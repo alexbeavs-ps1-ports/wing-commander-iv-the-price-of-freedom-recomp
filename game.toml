@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "Wing Commander IV - The Price of Freedom"
+id = "SLUS-00270"
+players = 1
+exe = "disc/SLUS_002.70"
+disc = "disc/Wing Commander IV - The Price of Freedom (USA) (Disc 1).cue"
+discs = ["disc/Wing Commander IV - The Price of Freedom (USA) (Disc 1).cue", "disc/Wing Commander IV - The Price of Freedom (USA) (Disc 2).cue", "disc/Wing Commander IV - The Price of Freedom (USA) (Disc 3).cue", "disc/Wing Commander IV - The Price of Freedom (USA) (Disc 4).cue"]
+disc_serials = ["SLUS-00270", "SLUS-00271", "SLUS-00272", "SLUS-00273"]
+load_address = "0x80010000"
+entry_pc = "0x8005CE60"
+text_size = "0x00085800"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "Wing Commander IV - The Price of Freedom (USA) (Disc 1).bin"
+cue_name = "Wing Commander IV - The Price of Freedom (USA) (Disc 1).cue"
+boot_exe = "SLUS_002.70"
+known_sizes = [735032928]
+known_md5 = [
+  "5db373c4782b6f548c1ee2d90baae65b",
+]
+known_sha1 = [
+  "5602eb977c2976b157529edef9d18449bdf6cd65",
+]
+known_crc32 = [
+  "b95972ac",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH1001.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "Wing Commander IV - The Price of Freedom Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 1
+required_disc_fp = "361f6f3c903a5b8695f64d4a4abc49ebd7de14e5534d5d8ff4f440861996037e"

@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "id": "wing-commander-iv-the-price-of-freedom-psx",
+  "name": "Wing Commander IV - The Price of Freedom",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "wing-commander-iv-the-price-of-freedom-recomp",
+  "rom_identity": {
+    "crc32": [
+      "b95972ac",
+      "7bab69f6",
+      "18feb5af",
+      "a733cdd8"
+    ],
+    "md5": [
+      "5db373c4782b6f548c1ee2d90baae65b",
+      "374e1939dcc4108a5567b7b3485d7f14",
+      "4953c8d5c3a5d43a65020c0420892a3c",
+      "9a6545131e8a1cae59f73ea862248b27"
+    ],
+    "sha1": [
+      "5602eb977c2976b157529edef9d18449bdf6cd65",
+      "7a9e0c037294de0f0c386848f5321361f5eb872d",
+      "c613ca3186fe47c3263722cde51e7ab292268862",
+      "36cff672ae697c3a92b353a80a7d117c698c3e3d"
+    ],
+    "disc_serials": [
+      "SLUS-00270",
+      "SLUS-00271",
+      "SLUS-00272",
+      "SLUS-00273"
+    ],
+    "sizes": [
+      735032928,
+      706832448,
+      739772208,
+      683947488
+    ],
+    "filenames": [
+      "Wing Commander IV - The Price of Freedom (USA) (Disc 1).cue",
+      "Wing Commander IV - The Price of Freedom (USA) (Disc 1).bin",
+      "Wing Commander IV - The Price of Freedom (USA) (Disc 2).cue",
+      "Wing Commander IV - The Price of Freedom (USA) (Disc 2).bin",
+      "Wing Commander IV - The Price of Freedom (USA) (Disc 3).cue",
+      "Wing Commander IV - The Price of Freedom (USA) (Disc 3).bin",
+      "Wing Commander IV - The Price of Freedom (USA) (Disc 4).cue",
+      "Wing Commander IV - The Price of Freedom (USA) (Disc 4).bin"
+    ],
+    "track_counts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "disc_fps": [
+      "361f6f3c903a5b8695f64d4a4abc49ebd7de14e5534d5d8ff4f440861996037e",
+      "acd21c1e14776fb13af4652ad15128540dbcaf978f7d0bd032e2cb5724b9880f",
+      "0d443c0eabd33244df2833f47cf2c58f372c14b1ce85ed67cbd0a2dbe0429cbb",
+      "f137fc80d870da7368b400815b740b354d0225fe0198ad1eefb4662cf906e278"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/wing-commander-iv-the-price-of-freedom-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "wing-commander-iv-the-price-of-freedom-*-windows-x64.zip",
+      "linux-x64": "wing-commander-iv-the-price-of-freedom-*-linux-x64.zip",
+      "macos-arm64": "wing-commander-iv-the-price-of-freedom-*-macos-arm64.zip",
+      "macos-x64": "wing-commander-iv-the-price-of-freedom-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "wing_commander_iv_the_price_of_freedom.exe",
+    "linux": "wing_commander_iv_the_price_of_freedom",
+    "macos": "wing_commander_iv_the_price_of_freedom"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/wing-commander-iv-the-price-of-freedom-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

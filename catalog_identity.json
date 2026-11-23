@@ -1,0 +1,101 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "Wing Commander IV - The Price of Freedom",
+    "id": "SLUS-00270",
+    "boot_exe": "SLUS_002.70"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "USA",
+    "players": 1
+  },
+  "rom_identity": {
+    "cue_name": "Wing Commander IV - The Price of Freedom (USA) (Disc 1).cue",
+    "bin_name": "Wing Commander IV - The Price of Freedom (USA) (Disc 1).bin",
+    "track_counts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 735032928,
+      "md5": "5db373c4782b6f548c1ee2d90baae65b",
+      "sha1": "5602eb977c2976b157529edef9d18449bdf6cd65",
+      "crc32": "b95972ac"
+    },
+    "disc_fp": "361f6f3c903a5b8695f64d4a4abc49ebd7de14e5534d5d8ff4f440861996037e",
+    "discs": [
+      {
+        "index": 1,
+        "cue_name": "Wing Commander IV - The Price of Freedom (USA) (Disc 1).cue",
+        "bin_name": "Wing Commander IV - The Price of Freedom (USA) (Disc 1).bin",
+        "size": 735032928,
+        "md5": "5db373c4782b6f548c1ee2d90baae65b",
+        "sha1": "5602eb977c2976b157529edef9d18449bdf6cd65",
+        "crc32": "b95972ac",
+        "track_count": 1,
+        "serial": "SLUS-00270",
+        "disc_fp": "361f6f3c903a5b8695f64d4a4abc49ebd7de14e5534d5d8ff4f440861996037e"
+      },
+      {
+        "index": 2,
+        "cue_name": "Wing Commander IV - The Price of Freedom (USA) (Disc 2).cue",
+        "bin_name": "Wing Commander IV - The Price of Freedom (USA) (Disc 2).bin",
+        "size": 706832448,
+        "md5": "374e1939dcc4108a5567b7b3485d7f14",
+        "sha1": "7a9e0c037294de0f0c386848f5321361f5eb872d",
+        "crc32": "7bab69f6",
+        "track_count": 1,
+        "serial": "SLUS-00271",
+        "disc_fp": "acd21c1e14776fb13af4652ad15128540dbcaf978f7d0bd032e2cb5724b9880f"
+      },
+      {
+        "index": 3,
+        "cue_name": "Wing Commander IV - The Price of Freedom (USA) (Disc 3).cue",
+        "bin_name": "Wing Commander IV - The Price of Freedom (USA) (Disc 3).bin",
+        "size": 739772208,
+        "md5": "4953c8d5c3a5d43a65020c0420892a3c",
+        "sha1": "c613ca3186fe47c3263722cde51e7ab292268862",
+        "crc32": "18feb5af",
+        "track_count": 1,
+        "serial": "SLUS-00272",
+        "disc_fp": "0d443c0eabd33244df2833f47cf2c58f372c14b1ce85ed67cbd0a2dbe0429cbb"
+      },
+      {
+        "index": 4,
+        "cue_name": "Wing Commander IV - The Price of Freedom (USA) (Disc 4).cue",
+        "bin_name": "Wing Commander IV - The Price of Freedom (USA) (Disc 4).bin",
+        "size": 683947488,
+        "md5": "9a6545131e8a1cae59f73ea862248b27",
+        "sha1": "36cff672ae697c3a92b353a80a7d117c698c3e3d",
+        "crc32": "a733cdd8",
+        "track_count": 1,
+        "serial": "SLUS-00273",
+        "disc_fp": "f137fc80d870da7368b400815b740b354d0225fe0198ad1eefb4662cf906e278"
+      }
+    ]
+  },
+  "exe": {
+    "load_address": "0x80010000",
+    "entry_pc": "0x8005CE60",
+    "text_size": "0x00085800",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 950,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [
+    "cue has only 1 TRACK — Track-01-only dumps fail multi-track netplay/catalog gates; prefer a full Redump cue."
+  ],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}

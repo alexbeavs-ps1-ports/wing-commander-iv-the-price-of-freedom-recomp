@@ -1,0 +1,13 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Wing Commander IV - The Price of Freedom",
+  "system": "PS1",
+  "type": "recomp",
+  "toolchain": "psxrecomp",
+  "status": "exploring",
+  "project": "wing-commander-iv-the-price-of-freedom-recomp",
+  "original": {
+    "region": "USA",
+    "serial": "SLUS-00270"
+  }
+}
